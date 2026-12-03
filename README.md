@@ -38,7 +38,7 @@ Atualmente estou cursando um tecnólogo de 2 anos, buscando desenvolver minhas h
 <!-- ======= Redes sociais ======= -->
 ### Contatos:
 <p>
-[E-mail]: derik.gss.dev@gmail.com
+[E-mail]: derik.gss.dev@gmail.com <br>
 [Discord]: Derikgss
 </p>
 
