@@ -7,9 +7,9 @@ Atualmente estou cursando um tecnólogo de 2 anos, buscando desenvolver minhas h
 
 <!-- ======= Linguagens de Programação ======= -->
 ### Estudando:
-[x] Testes Unitário <br>
-[ ] Programação Orientada a eventos <br>
-[ ] Arquitetura Hexagonal <br>
+- [x] Testes Unitário <br>
+- [ ] Programação Orientada a eventos <br>
+- [ ] Arquitetura Hexagonal <br>
 
 <!-- ===== Ferramentas ==== -->
 ### Utilizo as ferramentas:
